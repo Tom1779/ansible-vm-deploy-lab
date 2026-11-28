@@ -5,3 +5,4 @@ __pycache__/
 # Secrets (for later: Vault password files, env files)
 .vault_pass*
 *.envrc
+.env
