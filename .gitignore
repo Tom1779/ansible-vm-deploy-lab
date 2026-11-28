@@ -1,0 +1,10 @@
+# Real inventory: environment-specific, never commit
+inventory.ini
+
+# Ansible / Python clutter
+*.retry
+__pycache__/
+
+# Secrets (for later: Vault password files, env files)
+.vault_pass*
+*.env

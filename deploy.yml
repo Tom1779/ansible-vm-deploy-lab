@@ -1,0 +1,11 @@
+- name: Testing Ansible
+  hosts: test_servers
+
+  vars:
+    app_dir: /home/<user>/adhoc-test
+
+  tasks:
+    - name: Ensure application directory exists
+      ansible.builtin.file:
+        path: "{{ app_dir }}"
+        state: directory
