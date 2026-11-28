@@ -9,3 +9,15 @@
       ansible.builtin.file:
         path: "{{ app_dir }}"
         state: directory
+
+  
+- name: Install Packages on VM
+  hosts: app_servers
+  
+  tasks:
+    - name: Install Packages
+      ansible.builtin.apt:
+        name: tree
+        state: present
+        update_cache: yes
+      become: true
