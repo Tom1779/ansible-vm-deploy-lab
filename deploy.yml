@@ -2,7 +2,7 @@
   hosts: test_servers
 
   vars:
-    app_dir: /home/<user>/adhoc-test
+    app_dir: "{{ ansible_env.HOME }}/adhoc-test"
 
   tasks:
     - name: Ensure application directory exists
